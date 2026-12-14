@@ -83,7 +83,7 @@ Ohjelman tulostuksesta on liitetty kuvakaappaus, jossa matkakohteena on Oslo.
 
 Ohjelman kuvakaappaus
 
-kuvakaappaus_oslo.png
+![Ohjelman tulostus – Oslo](kuvakaappaus_oslo.png)
 
 
 Käytetyt työkalut ja tekniikat
